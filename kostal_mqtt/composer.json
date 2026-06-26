@@ -1,0 +1,8 @@
+{
+    "name": "local/kostal-mqtt",
+    "description": "Kostal PV Wechselrichter MQTT Bridge",
+    "require": {
+        "php": ">=7.4",
+        "bluerhinos/phpmqtt": "^1.0"
+    }
+}
