@@ -168,7 +168,7 @@ if ($leer == 1) {
 }
 $stop = strlen($temp);
 $temp = substr ( $temp ,$start+4,$stop);
-$aktuellwatt = $leistungphase1 + $leistungphase2 + $leistungphase3;
+$aktuellwatt = intval($leistungphase1) + intval($leistungphase2) + intval($leistungphase3);
 
 $stromstring1 = str_replace(".","",$stromstring1);
 $stromstring2 = str_replace(".","",$stromstring2);
